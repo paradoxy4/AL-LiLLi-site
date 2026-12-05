@@ -1,0 +1,679 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- وسوم تهيئة محركات البحث (SEO) -->
+    <title>عائلة الليلي / الللي — سجل النسب والتاريخ</title>
+    <meta name="description" content="وثيقة تعريفية في نسب وأصول عائلة الليلي (الللي)، فرع من قبيلة غانم (الغنيمي) الحسينية، وجذورهم في أسيوط بمصر وانتشارهم في الوطن العربي، وسجل الزوار.">
+    <meta name="keywords" content="عائلة الليلي, عائلة الللي, الليلي, الللي, قبيلة غانم, الغنيمي, السادة الحسينيون, نسب عائلة الليلي, الليلي أسيوط, السيد البيومي الليلي, السيد هاشم الليلي, السيد أحمد الليلي, شرف الدين اليافعي الحسيني">
+    <meta name="author" content="أرشيف عائلة الليلي / الللي">
+    <meta name="robots" content="index, follow">
+    
+    <!-- وسوم المشاركة الاجتماعية -->
+    <meta property="og:title" content="عائلة الليلي / الللي — سجل النسب والتاريخ">
+    <meta property="og:description" content="توثيق نسب عائلة الليلي (الللي) الممتد إلى الحسين بن علي بن أبي طالب رضي الله عنهما، وأصل العائلة في أسيوط وساداتها.">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ar_AR">
+
+    <!-- بيانات مهيكلة لمحركات البحث (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "عائلة الليلي / الللي — سجل النسب والتاريخ",
+      "alternativeHeadline": "فرعٌ من قبيلة غانم (الغنيمي) الحسينية",
+      "inLanguage": "ar",
+      "description": "توثيق شامل لنسب عائلة الليلي (الللي) الممتد إلى الحسين بن علي بن أبي طالب رضي الله عنهما، وأصل العائلة في أسيوط بمصر، وسبب التسمية وسادات العائلة.",
+      "about": {
+        "@type": "Thing",
+        "name": "عائلة الليلي / الللي"
+      }
+    }
+    </script>
+
+    <!-- خطوط Google Fonts العربية الكلاسيكية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'amiri': ['Amiri', 'Georgia', 'serif'],
+                        'ibm': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+                    },
+                    colors: {
+                        parchment: {
+                            bg: '#FAF7F2',
+                            paper: '#FDFBF7',
+                            subtle: '#F4EFE6',
+                        },
+                        charcoal: {
+                            ink: '#1E1C1A',
+                            muted: '#4A4640',
+                            light: '#756F66',
+                        },
+                        bronze: {
+                            DEFAULT: '#8C5A2B',
+                            dark: '#6E451E',
+                            light: '#B07D4B',
+                        },
+                        hairline: '#E2D9CC',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF7F2;
+            color: #1E1C1A;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* إطار المخطوطة الهادئ للنسب */
+        .lineage-sheet {
+            position: relative;
+            background-color: #FDFBF7;
+            border: 1px solid #E2D9CC;
+            padding: 2rem 1.5rem;
+        }
+        @media (min-width: 640px) {
+            .lineage-sheet {
+                padding: 2.75rem 3rem;
+            }
+        }
+        .lineage-sheet::after {
+            content: '';
+            position: absolute;
+            inset: 5px;
+            border: 1px solid rgba(140, 90, 43, 0.3);
+            pointer-events: none;
+        }
+
+        /* تنسيق شجرة الفروع والأعقاب بأسلوب الفهارس العربية */
+        .branch-tree {
+            border-right: 1px solid #D5C9B8;
+            padding-right: 1.4rem;
+            margin-right: 0.4rem;
+        }
+        .branch-node {
+            position: relative;
+        }
+        .branch-node::before {
+            content: '';
+            position: absolute;
+            right: -1.4rem;
+            top: 0.9rem;
+            width: 1rem;
+            height: 1px;
+            background-color: #D5C9B8;
+        }
+        .sub-tree {
+            border-right: 1px dashed #DFD4C5;
+            padding-right: 1.2rem;
+            margin-right: 0.3rem;
+            margin-top: 0.65rem;
+        }
+        .sub-node {
+            position: relative;
+        }
+        .sub-node::before {
+            content: '';
+            position: absolute;
+            right: -1.2rem;
+            top: 0.85rem;
+            width: 0.8rem;
+            height: 1px;
+            background-color: #DFD4C5;
+        }
+
+        @media print {
+            body { background: #FFFFFF; }
+            nav, #guestbook-form-wrap { display: none; }
+        }
+    </style>
+</head>
+<body class="selection:bg-bronze/15 selection:text-charcoal-ink">
+
+    <!-- عمود القراءة المركزي -->
+    <div class="max-w-[760px] mx-auto px-5 sm:px-8 py-12 sm:py-20">
+
+        <!-- ترويسة الصفحة -->
+        <header class="text-center pb-8 border-b border-hairline">
+            <h1 class="font-amiri font-bold text-4xl sm:text-5xl text-charcoal-ink leading-[1.3] mb-3">
+                عائلة الليلي / الللي
+            </h1>
+            
+            <p class="font-amiri text-xl sm:text-2xl text-bronze-dark">
+                فرعٌ من قبيلة غانم (الغنيمي) الحسينية
+            </p>
+
+            <!-- فهرس التنقل السريع -->
+            <nav aria-label="أقسام الصفحة" class="mt-7 pt-4 border-t border-hairline/70 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs sm:text-sm font-ibm text-charcoal-muted">
+                <a href="#lineage" class="hover:text-bronze transition-colors">سلسلة النسب الشريف</a>
+                <span class="text-hairline select-none">❖</span>
+                <a href="#origin" class="hover:text-bronze transition-colors">الأصل والانتشار</a>
+                <span class="text-hairline select-none">❖</span>
+                <a href="#naming" class="hover:text-bronze transition-colors">سبب التسمية بالليلي</a>
+                <span class="text-hairline select-none">❖</span>
+                <a href="#leaders" class="hover:text-bronze transition-colors">سادات العائلة وأعقابهم</a>
+                <span class="text-hairline select-none">❖</span>
+                <a href="#notice" class="hover:text-bronze transition-colors">تنويه في اللقب</a>
+                <span class="text-hairline select-none">❖</span>
+                <a href="#guestbook" class="hover:text-bronze transition-colors font-medium text-bronze-dark">سجل الزوار</a>
+            </nav>
+        </header>
+
+        <!-- المتن التحريري -->
+        <main class="space-y-14 pt-10 sm:pt-12">
+
+            <!-- سلسلة النسب الشريف -->
+            <section id="lineage" class="scroll-mt-10 space-y-5">
+                <h2 class="font-amiri font-bold text-2xl sm:text-3xl text-charcoal-ink text-center">
+                    سلسلة النسب الشريف
+                </h2>
+
+                <div class="lineage-sheet">
+                    <p class="font-amiri text-xl sm:text-[1.4rem] leading-[2.25] text-charcoal-ink text-justify">
+                        عائلة الليلي / الللي هي فرع صغير من فروع <strong class="font-bold text-bronze-dark">قبيلة غانم</strong> أو <strong class="font-bold text-bronze-dark">الغنيمي</strong> نسباً إلى: <strong class="font-bold text-bronze-dark">غانم</strong> بن <strong class="font-bold text-bronze-dark">غنيم</strong> بن سليم بن مطر بن دياب بن عبدالعزيز بطيخه بن محمد بن وافي بن <strong class="font-bold text-bronze-dark">شرف الدين اليافعي الحسيني</strong> بن إبراهيم بن عثمان بن خضر بن موسى بن يحيى بن علي بن محمد بن عثمان بن <strong class="font-bold text-bronze-dark">حسين الفاسي</strong> بن محمد بن موسى بن يحيى بن عيسى بن علي التقي بن محمد بن <strong class="font-bold text-bronze-dark">حسن العسكري</strong> بن <strong class="font-bold text-bronze-dark">علي الهادي</strong> بن <strong class="font-bold text-bronze-dark">محمد الجواد</strong> بن <strong class="font-bold text-bronze-dark">علي الرضا</strong> بن <strong class="font-bold text-bronze-dark">موسى الكاظم</strong> بن <strong class="font-bold text-bronze-dark">جعفر الصادق</strong> بن <strong class="font-bold text-bronze-dark">محمد الباقر</strong> بن <strong class="font-bold text-bronze-dark">علي زين العابدين</strong> بن <strong class="font-bold text-bronze-dark">الحسين</strong> بن <strong class="font-bold text-bronze-dark">علي بن أبي طالب</strong> رضوان الله عليهم.
+                    </p>
+                </div>
+            </section>
+
+            <!-- أبناء غنيم وفروع القبيلة -->
+            <section id="branches" class="scroll-mt-10 space-y-3">
+                <h2 class="font-amiri font-bold text-2xl sm:text-[1.7rem] text-charcoal-ink">
+                    أبناء غنيم وفروع القبيلة
+                </h2>
+                <p class="font-ibm text-base sm:text-[1.05rem] leading-[2] text-charcoal-ink bg-parchment-subtle/80 border-r-2 border-bronze px-5 py-4 text-justify">
+                    مع العلم أن <strong class="font-semibold">غنيم</strong> قد أعقب ثلاثة أبناء وهم: <strong class="font-semibold">سعيد بن غنيم</strong>، و<strong class="font-semibold">غويل بن غنيم</strong>، و<strong class="font-semibold">غانم بن غنيم</strong>؛ فمن كان ينتسب إليهم فهم أبناء عمومة مع اختلاف الفروع والأفخاذ.
+                </p>
+            </section>
+
+            <!-- فاصل زخرفي -->
+            <div class="text-center text-bronze/75 text-base select-none tracking-[0.5em]" aria-hidden="true">
+                ❖ ❖ ❖
+            </div>
+
+            <!-- الأصل والانتشار -->
+            <section id="origin" class="scroll-mt-10 space-y-4">
+                <h2 class="font-amiri font-bold text-2xl sm:text-3xl text-charcoal-ink">
+                    الأصل والانتشار
+                </h2>
+
+                <p class="font-ibm text-base sm:text-[1.06rem] leading-[2] text-charcoal-ink text-justify">
+                    يعود أصل العائلة إلى <strong class="font-semibold">مصر، وتحديداً أسيوط</strong>، عندما هاجر <strong class="font-semibold">غانم</strong> من اليمن إلى أسيوط واستقر هناك، حيث انتشرت ذريته في بقاع الدول العربية مثل فلسطين والسعودية والأردن والمغرب، ولكن <span class="underline decoration-bronze/60 underline-offset-4 font-medium">الأصل يبقى مصرياً</span>.
+                </p>
+
+                <div class="pt-3 pb-3 border-y border-hairline flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-ibm text-charcoal-muted">
+                    <span class="font-medium text-bronze-dark">ديار الانتشار:</span>
+                    <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <span class="font-semibold text-charcoal-ink">مصر (أسيوط — الأصل)</span>
+                        <span class="text-bronze">•</span>
+                        <span>فلسطين</span>
+                        <span class="text-bronze">•</span>
+                        <span>السعودية</span>
+                        <span class="text-bronze">•</span>
+                        <span>الأردن</span>
+                        <span class="text-bronze">•</span>
+                        <span>المغرب</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- فاصل زخرفي -->
+            <div class="text-center text-bronze/75 text-base select-none tracking-[0.5em]" aria-hidden="true">
+                ❖ ❖ ❖
+            </div>
+
+            <!-- سبب التسمية بالليلي -->
+            <section id="naming" class="scroll-mt-10 space-y-5">
+                <h2 class="font-amiri font-bold text-2xl sm:text-3xl text-charcoal-ink">
+                    سبب التسمية بالليلي
+                </h2>
+
+                <p class="font-ibm text-base sm:text-[1.06rem] leading-[2] text-charcoal-ink text-justify">
+                    اتفق بعض كبار العائلة أن أصل الاسم جاء من <strong class="font-semibold">الليل</strong>؛ حيث كان الرأس المؤسس للعائلة متضرعاً كثير الورع يسير وحده ليلاً، حتى إن بعض سكان المدينة عاتبوه على ألا يفعل ذلك، فكان يجيبهم:
+                </p>
+
+                <figure class="my-6 py-6 px-6 border-y border-bronze/40 bg-parchment-paper text-center">
+                    <blockquote class="font-amiri font-bold text-3xl sm:text-4xl text-bronze-dark">
+                        « الليل لي »
+                    </blockquote>
+                </figure>
+
+                <p class="font-ibm text-base sm:text-[1.06rem] leading-[2] text-charcoal-ink text-justify">
+                    فأطلقوا عليه كنية <strong class="font-semibold">«الليلي»</strong>، حيث توارثها فيما بعد أبناؤه وأصبحوا يتسمون بها بدلاً من اسم القبيلة الأصلي اكتفاءً باسم الفخذ المؤسس.
+                </p>
+            </section>
+
+            <!-- فاصل زخرفي -->
+            <div class="text-center text-bronze/75 text-base select-none tracking-[0.5em]" aria-hidden="true">
+                ❖ ❖ ❖
+            </div>
+
+            <!-- سادات العائلة وأعقابهم -->
+            <section id="leaders" class="scroll-mt-10 space-y-6">
+                <div class="space-y-2">
+                    <h2 class="font-amiri font-bold text-2xl sm:text-3xl text-charcoal-ink">
+                        سادات العائلة وأعقابهم
+                    </h2>
+                    <p class="font-ibm text-sm sm:text-base text-charcoal-muted">
+                        تبرز عدة شخصيات لها مكانتها ونفوذها في هذه العائلة الكريمة، من أبرزها ثلاثة سادات:
+                    </p>
+                </div>
+
+                <div class="branch-tree space-y-9 pt-1">
+
+                    <!-- 1. السيد البيومي -->
+                    <article class="branch-node space-y-3">
+                        <h3 class="font-amiri font-bold text-xl sm:text-2xl text-charcoal-ink">
+                            ١- السيد البيومي بن إبراهيم بن إبراهيم الأكبر الليلي
+                        </h3>
+
+                        <p class="font-ibm text-sm sm:text-[0.98rem] leading-[1.95] text-charcoal-muted">
+                            وهو من أكبر الفروع وأشهرها، فقد كان للسيد البيومي أخوان من أبيه إبراهيم حيث أعقب إبراهيم:
+                        </p>
+
+                        <ul class="sub-tree space-y-1.5 font-amiri text-lg text-charcoal-ink">
+                            <li class="sub-node">أحمد بن إبراهيم بن إبراهيم الأكبر</li>
+                            <li class="sub-node">محمد بن إبراهيم بن إبراهيم الأكبر</li>
+                        </ul>
+
+                        <p class="font-ibm text-sm sm:text-[0.98rem] leading-[1.95] text-charcoal-muted pt-1">
+                            وقد أعقب <strong class="font-semibold text-charcoal-ink">السيد البيومي</strong> خمسة أبناء:
+                        </p>
+
+                        <ol class="sub-tree space-y-1.5 font-amiri text-lg text-charcoal-ink">
+                            <li class="sub-node">صلاح بن السيد البيومي بن إبراهيم بن إبراهيم الأكبر</li>
+                            <li class="sub-node">إبراهيم بن السيد البيومي بن إبراهيم بن إبراهيم الأكبر</li>
+                            <li class="sub-node">محسن بن السيد البيومي بن إبراهيم بن إبراهيم الأكبر</li>
+                            <li class="sub-node">فرج بن السيد البيومي بن إبراهيم بن إبراهيم الأكبر</li>
+                            <li class="sub-node">علي بن السيد البيومي بن إبراهيم بن إبراهيم الأكبر</li>
+                        </ol>
+                    </article>
+
+                    <!-- 2. السيد هاشم الليلي -->
+                    <article class="branch-node space-y-2">
+                        <h3 class="font-amiri font-bold text-xl sm:text-2xl text-charcoal-ink">
+                            ٢- السيد هاشم الليلي
+                        </h3>
+
+                        <p class="font-ibm text-sm sm:text-[0.98rem] leading-[1.95] text-charcoal-muted">
+                            وهو أحد أفراد الفروع الأصلية التي سكنت أسيوط.
+                        </p>
+                    </article>
+
+                    <!-- 3. السيد أحمد بن إبراهيم الليلي -->
+                    <article class="branch-node space-y-3">
+                        <h3 class="font-amiri font-bold text-xl sm:text-2xl text-charcoal-ink">
+                            ٣- السيد أحمد بن إبراهيم الليلي
+                        </h3>
+
+                        <p class="font-ibm text-sm sm:text-[0.98rem] leading-[1.95] text-charcoal-muted text-justify">
+                            حيث يُعتبر السيد أحمد أخاً لإبراهيم وعمّاً للسيد البيومي، فهم أقرب لبعض من السيد هاشم من حيث النسب. وكان للسيد أحمد ابنٌ واحد فقد أعقب <strong class="font-semibold text-charcoal-ink">عبدالله</strong> فقط، ومن عبدالله أعقب ثلاثة أبناء وهم:
+                        </p>
+
+                        <ul class="sub-tree space-y-1.5 font-amiri text-lg text-charcoal-ink">
+                            <li class="sub-node">يوسف بن عبدالله</li>
+                            <li class="sub-node">علي بن عبدالله</li>
+                            <li class="sub-node">موسى بن عبدالله</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- فاصل زخرفي -->
+            <div class="text-center text-bronze/75 text-base select-none tracking-[0.5em]" aria-hidden="true">
+                ❖ ❖ ❖
+            </div>
+
+            <!-- تنويه في لقب السيد والشريف -->
+            <section id="notice" class="scroll-mt-10">
+                <div class="bg-parchment-paper border border-hairline p-6 sm:p-8 space-y-4">
+                    <h2 class="font-amiri font-bold text-2xl text-charcoal-ink">
+                        تنويه في لقب السيد والشريف
+                    </h2>
+
+                    <div class="font-ibm text-sm sm:text-[0.98rem] leading-[2] text-charcoal-ink space-y-3 text-justify">
+                        <p>
+                            لا يصح تسميتهم بـ <strong class="font-semibold">الشريف بن فلان</strong> لأن كنية <strong>الشريف</strong> تُكنّى لمن هم <strong class="font-semibold">حسنيون</strong> لذلك يُطلق عليهم اسم <strong>الأشراف</strong> نسباً للحسن بن علي بن أبي طالب رضي الله عنهما وطيب الله ثراهما، والعكس صحيح لا يصح القول لمن هم من الأشراف بـ <strong class="font-semibold">السيد بن فلان</strong> لأن لقب <strong class="text-bronze-dark font-semibold">السيد</strong> أُعطي للسادة الحسينيين نسباً للحسين بن علي بن أبي طالب رضي الله عنهما وطيب الله ثراهما.
+                        </p>
+                        <p class="pt-2 border-t border-hairline/80 text-charcoal-muted">
+                            وبما أن جذور عائلة الليلي تعود إلى <strong class="text-charcoal-ink font-semibold">اليافعي الحسيني</strong> فقد وردت كنية <strong class="text-bronze-dark font-semibold">«السيد»</strong> صريحة في أسماء أجداد العائلة.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- نبذة ومآثر -->
+            <section id="virtues" class="scroll-mt-10 space-y-3">
+                <h2 class="font-amiri font-bold text-2xl sm:text-3xl text-charcoal-ink">
+                    نبذة ومآثر
+                </h2>
+                <p class="font-amiri text-xl sm:text-[1.35rem] leading-[2] text-charcoal-ink text-justify">
+                    اشتهر أبناء هذه العائلة بخدمة بيت الله الحرام والمصحف الشريف، فتجد بعض أبنائها زاهدين، هذا والله أعلم.
+                </p>
+            </section>
+
+            <!-- فاصل زخرفي -->
+            <div class="text-center text-bronze/75 text-base select-none tracking-[0.5em]" aria-hidden="true">
+                ❖ ❖ ❖
+            </div>
+
+            <!-- سجل الزوار والتعليقات -->
+            <section id="guestbook" class="scroll-mt-10 space-y-8 pt-2">
+                <div class="space-y-1.5">
+                    <h2 class="font-amiri font-bold text-2xl sm:text-3xl text-charcoal-ink">
+                        سجل الزوار والتعليقات
+                    </h2>
+                    <p class="font-ibm text-sm sm:text-base text-charcoal-muted">
+                        مساحة لأبناء العائلة والزوار الكرام لتسجيل التحية أو إضافة ما لديهم من صلة أو تعليق.
+                    </p>
+                </div>
+
+                <!-- نموذج إضافة تعليق -->
+                <div id="guestbook-form-wrap" class="bg-parchment-paper border border-hairline p-5 sm:p-7">
+                    <form id="comment-form" class="space-y-4" novalidate>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="visitor-name" class="block font-ibm text-xs sm:text-sm font-medium text-charcoal-ink mb-1.5">
+                                    الاسم الكريم <span class="text-bronze">*</span>
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="visitor-name" 
+                                    name="visitor-name"
+                                    maxlength="60"
+                                    required
+                                    placeholder="مثال: محمد الليلي"
+                                    class="w-full bg-parchment-bg border border-hairline px-3.5 py-2.5 text-sm font-ibm text-charcoal-ink placeholder:text-charcoal-light/60 focus:outline-none focus:border-bronze transition-colors"
+                                >
+                            </div>
+
+                            <div>
+                                <label for="visitor-branch" class="block font-ibm text-xs sm:text-sm font-medium text-charcoal-ink mb-1.5">
+                                    البلد أو الفرع <span class="text-charcoal-light font-normal">(اختياري)</span>
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="visitor-branch" 
+                                    name="visitor-branch"
+                                    maxlength="60"
+                                    placeholder="مثال: أسيوط / السعودية / فرع البيومي"
+                                    class="w-full bg-parchment-bg border border-hairline px-3.5 py-2.5 text-sm font-ibm text-charcoal-ink placeholder:text-charcoal-light/60 focus:outline-none focus:border-bronze transition-colors"
+                                >
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="visitor-message" class="block font-ibm text-xs sm:text-sm font-medium text-charcoal-ink mb-1.5">
+                                التعليق أو الرسالة <span class="text-bronze">*</span>
+                            </label>
+                            <textarea 
+                                id="visitor-message" 
+                                name="visitor-message"
+                                rows="3"
+                                maxlength="600"
+                                required
+                                placeholder="اكتب كلمتك هنا..."
+                                class="w-full bg-parchment-bg border border-hairline px-3.5 py-2.5 text-sm font-ibm text-charcoal-ink placeholder:text-charcoal-light/60 focus:outline-none focus:border-bronze transition-colors resize-y"
+                            ></textarea>
+                        </div>
+
+                        <!-- رسالة تنبيه داخلية (بديل alert) -->
+                        <div id="form-feedback" class="hidden text-xs sm:text-sm font-ibm px-3.5 py-2.5 border"></div>
+
+                        <div class="flex items-center justify-between pt-1">
+                            <span id="comments-count" class="font-ibm text-xs text-charcoal-light">
+                                جاري تحميل السجل...
+                            </span>
+                            <button 
+                                type="submit" 
+                                id="submit-btn"
+                                class="bg-bronze hover:bg-bronze-dark text-parchment-paper font-ibm text-sm font-medium px-6 py-2.5 transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                            >
+                                نشر التعليق
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- قائمة التعليقات المعروضة -->
+                <div id="comments-list" class="space-y-4">
+                    <div class="text-center py-8 font-ibm text-sm text-charcoal-light border border-dashed border-hairline">
+                        جاري جلب المشاركات...
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- تذييل الصفحة -->
+        <footer class="mt-16 pt-8 border-t border-hairline text-center space-y-1.5">
+            <p class="font-amiri text-xl text-charcoal-ink font-bold">
+                سجل أنساب وتاريخ عائلة الليلي / الللي
+            </p>
+            <p class="font-ibm text-xs text-charcoal-light">
+                فرع قبيلة غانم (الغنيمي) — السادة الحسينيون
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- ربط قاعدة البيانات السحابية لحفظ تعليقات الزوار -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // عناصر الواجهة
+        const commentForm = document.getElementById('comment-form');
+        const nameInput = document.getElementById('visitor-name');
+        const branchInput = document.getElementById('visitor-branch');
+        const messageInput = document.getElementById('visitor-message');
+        const submitBtn = document.getElementById('submit-btn');
+        const feedbackBox = document.getElementById('form-feedback');
+        const commentsList = document.getElementById('comments-list');
+        const commentsCount = document.getElementById('comments-count');
+
+        // دالة إظهار التنبيهات النصية الأنيقة
+        function showFeedback(text, isError = false) {
+            feedbackBox.textContent = text;
+            feedbackBox.classList.remove('hidden', 'bg-red-50', 'text-red-800', 'border-red-200', 'bg-parchment-subtle', 'text-bronze-dark', 'border-bronze/40');
+            if (isError) {
+                feedbackBox.classList.add('bg-red-50', 'text-red-800', 'border-red-200');
+            } else {
+                feedbackBox.classList.add('bg-parchment-subtle', 'text-bronze-dark', 'border-bronze/40');
+            }
+            setTimeout(() => {
+                feedbackBox.classList.add('hidden');
+            }, 4500);
+        }
+
+        // تنسيق التاريخ بالعربية
+        function formatArabicDate(timestamp) {
+            if (!timestamp) return 'الآن';
+            try {
+                const date = new Date(timestamp);
+                return new Intl.DateTimeFormat('ar-SA', {
+                    year: 'numeric',
+                    month: 'long',
+                    day: 'numeric',
+                    hour: '2-digit',
+                    minute: '2-digit'
+                }).format(date);
+            } catch (e) {
+                return '';
+            }
+        }
+
+        // حماية النصوص من حقن الأكواد (XSS)
+        function escapeHTML(str) {
+            const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
+
+        // عرض التعليقات في الصفحة
+        function renderComments(items) {
+            // ترتيب من الأحدث إلى الأقدم في الذاكرة
+            const sorted = [...items].sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+            
+            if (sorted.length === 0) {
+                commentsCount.textContent = 'لا توجد مشاركات بعد';
+                commentsList.innerHTML = `
+                    <div class="text-center py-10 px-4 font-ibm text-sm text-charcoal-light bg-parchment-paper border border-hairline">
+                        كن أول من يسجل اسمه وكلمته في سجل زوار عائلة الليلي / الللي.
+                    </div>
+                `;
+                return;
+            }
+
+            commentsCount.textContent = `عدد المشاركات: ${sorted.length}`;
+            commentsList.innerHTML = sorted.map(item => {
+                const safeName = escapeHTML(item.name || 'زائر كريم');
+                const safeBranch = item.branch ? escapeHTML(item.branch) : '';
+                const safeMessage = escapeHTML(item.message || '').replace(/\n/g, '<br>');
+                const dateText = formatArabicDate(item.createdAt);
+
+                return `
+                    <article class="bg-parchment-paper border border-hairline p-5 space-y-2.5">
+                        <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-hairline/60 pb-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <h3 class="font-amiri font-bold text-lg sm:text-xl text-charcoal-ink">
+                                    ${safeName}
+                                </h3>
+                                ${safeBranch ? `<span class="font-ibm text-xs text-bronze-dark bg-parchment-subtle px-2.5 py-0.5 border border-hairline">${safeBranch}</span>` : ''}
+                            </div>
+                            <time class="font-ibm text-xs text-charcoal-light">
+                                ${dateText}
+                            </time>
+                        </div>
+                        <p class="font-ibm text-sm sm:text-[0.96rem] leading-[1.9] text-charcoal-ink">
+                            ${safeMessage}
+                        </p>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // تهيئة الاتصال بقاعدة البيانات
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let inMemoryFallback = [];
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+
+        async function initGuestbook() {
+            try {
+                if (typeof __firebase_config === 'undefined' || !__firebase_config) {
+                    throw new Error('No cloud config');
+                }
+
+                const firebaseConfig = JSON.parse(__firebase_config);
+                const app = initializeApp(firebaseConfig);
+                auth = getAuth(app);
+                db = getFirestore(app);
+
+                // المصادقة أولاً قبل أي استعلام
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+                onAuthStateChanged(auth, (user) => {
+                    currentUser = user;
+                    if (user) {
+                        listenToComments();
+                    }
+                });
+            } catch (err) {
+                // في حال فتح الملف محلياً خارج البيئة السحابية يعمل السجل في الجلسة الحالية بسلاسة
+                renderComments(inMemoryFallback);
+            }
+        }
+
+        function listenToComments() {
+            if (!db || !currentUser) return;
+            const commentsRef = collection(db, 'artifacts', appId, 'public', 'data', 'guestbook_comments');
+            
+            onSnapshot(commentsRef, (snapshot) => {
+                const list = [];
+                snapshot.forEach(doc => {
+                    list.push({ id: doc.id, ...doc.data() });
+                });
+                renderComments(list);
+            }, (error) => {
+                commentsCount.textContent = 'تعذر تحميل المشاركات حالياً';
+            });
+        }
+
+        // إرسال تعليق جديد
+        commentForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const name = nameInput.value.trim();
+            const branch = branchInput.value.trim();
+            const message = messageInput.value.trim();
+
+            if (!name) {
+                showFeedback('يرجى كتابة الاسم الكريم قبل النشر.', true);
+                nameInput.focus();
+                return;
+            }
+            if (!message) {
+                showFeedback('يرجى كتابة نص التعليق قبل النشر.', true);
+                messageInput.focus();
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'جاري النشر...';
+
+            const newEntry = {
+                name,
+                branch,
+                message,
+                createdAt: Date.now(),
+                uid: currentUser ? currentUser.uid : 'guest'
+            };
+
+            try {
+                if (db && currentUser) {
+                    const commentsRef = collection(db, 'artifacts', appId, 'public', 'data', 'guestbook_comments');
+                    await addDoc(commentsRef, newEntry);
+                } else {
+                    inMemoryFallback.push(newEntry);
+                    renderComments(inMemoryFallback);
+                }
+
+                nameInput.value = '';
+                branchInput.value = '';
+                messageInput.value = '';
+                showFeedback('تم تسجيل مشاركتك في سجل الزوار بنجاح.');
+            } catch (error) {
+                showFeedback('حدث خطأ أثناء حفظ التعليق، يرجى المحاولة مرة أخرى.', true);
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'نشر التعليق';
+            }
+        });
+
+        initGuestbook();
+    </script>
+
+</body>
+</html>
